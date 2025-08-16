@@ -7,13 +7,15 @@ import lombok.AllArgsConstructor;
 
 import java.math.BigDecimal;
 
+// It's the first Entity/Model that we created,
+// talks about our product details
 @Entity
 @Table(name = "products")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
 public class Product {
-    
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;

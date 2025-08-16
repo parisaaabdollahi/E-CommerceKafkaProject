@@ -7,6 +7,8 @@ import lombok.AllArgsConstructor;
 
 import java.math.BigDecimal;
 
+// It's the third Entity/Model that we created,
+// talks about our orderItem details
 @Entity
 @Table(name = "order_items")
 @Data

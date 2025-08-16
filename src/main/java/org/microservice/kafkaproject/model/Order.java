@@ -9,6 +9,8 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
 
+// It's the second Entity/Model that we created,
+// talks about our order details
 @Entity
 @Table(name = "orders")
 @Data
